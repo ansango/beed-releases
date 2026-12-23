@@ -2,7 +2,7 @@
 
 **Your personal bookmarks & RSS reader, self-hosted.**
 
-[Website & Downloads](https://beed-app.ansango.com) · [Latest Release](https://github.com/ansango/beed-releases/releases/latest) · [Container Image (`ghcr.io`)](https://github.com/ansango/beed-releases/pkgs/container/beed)
+[Website & Downloads](https://beed-app.ansango.com) · [Latest Release](https://github.com/ansango/beed-releases/releases/latest) · [Container Image (`ghcr.io`)](https://github.com/users/ansango/packages/container/package/beed)
 
 **beed.** is a self-hosted personal bookmarks manager and RSS reader packed into a single static Go binary (`CGO_ENABLED=0`) with an embedded SvelteKit SPA, pure-Go SQLite + FTS5 full-text search, and local offline asset caching. Zero cloud lock-in, zero trackers, and zero external CDN calls.
 
